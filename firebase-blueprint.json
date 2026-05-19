@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "agenda": {
+      "title": "Agenda",
+      "description": "Represents a productivity task or agenda item.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "The title of the agenda item." },
+        "description": { "type": "string", "description": "Extended details about the agenda." },
+        "category": { "type": "string", "enum": ["daily", "important"], "description": "Main category of activity." },
+        "isUrgent": { "type": "boolean", "description": "Whether the agenda is urgent (Red theme)." },
+        "isCompleted": { "type": "boolean", "description": "Whether the task is finished." },
+        "date": { "type": "string", "format": "date", "description": "Target date for the agenda." },
+        "userId": { "type": "string", "description": "The owner of this agenda." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp." }
+      },
+      "required": ["title", "category", "isUrgent", "date", "userId"]
+    }
+  },
+  "firestore": {
+    "agendas/{agendaId}": {
+      "schema": "agenda",
+      "description": "Collection of user agendas."
+    }
+  }
+}

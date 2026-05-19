@@ -1,0 +1,6 @@
+{
+  "name": "Nadi Productivity",
+  "description": "Aplikasi pencatatan agenda harian yang estetik dengan fokus pada urgensi dan produktivitas bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
